@@ -1,9 +1,10 @@
 ### Yiğit Çetin
 
-Information Security Technology @ Ondokuz Mayıs University  
-Focused on Network Engineering & Infrastructure.
+Information Security Technology @ Ondokuz Mayıs University
+Focused on Network Engineering & Infrastructure.<br>
+*Currently seeking a Summer 2027 Internship.*
 
-**Stack:** Cisco Packet Tracer (CCNA), Routing & Switching, Wireshark.
+**Stack:** Cisco Packet Tracer (CCNA), Routing & Switching, Wireshark.<br>
 **Certifications:** Hackviser CAPT · Cisco CCNA (In Progress)
 
 ---
