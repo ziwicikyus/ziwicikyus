@@ -1,6 +1,6 @@
 ### Yiğit Çetin
 
-Information Security Technology @ Ondokuz Mayıs University
+Information Security Technology @ Ondokuz Mayıs University<br>
 Focused on Network Engineering & Infrastructure.<br>
 *Currently seeking a Summer 2027 Internship.*
 
